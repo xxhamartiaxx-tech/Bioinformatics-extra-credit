@@ -1,0 +1,11 @@
+PASS  simple local: 120/120 identities, DNA 91-450  710
+PASS  cds-only global == local score  710
+PASS  1-nt insertion: one frame jump, 120 identities, segments 91-270 & 272-451
+PASS  insertion inside a codon: 119 identities (that residue is lost)
+PASS  44-nt intron: one jump of 44 nt, 120 identities, score = 710-12
+PASS  global with intron, no flanks: all 120 residues aligned, 1 jump
+PASS  affine frame penalty: score = 710 - 12 - 0.25*44  687.0
+PASS  mutant protein: 3 codon gaps + 3 residue gaps, 117 aligned columns  {'matches': 117, 'identities': 105, 'positives': 107, 'codon_gaps': 3, 'residue_gaps': 3, 'frame_jumps': 0}
+PASS  60 random cases: single-frame DP equals independent Smith-Waterman reference
+
+0 failure(s)

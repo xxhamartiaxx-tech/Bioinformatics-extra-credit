@@ -1,0 +1,6 @@
+coding region in dna_simple: 91-450 (frame 1 of 91 => frame 2: (91-1)%3+1 = 1)
+dna_frameshift: 1 nt inserted after nt 270 -> segments 91-270 (frame 1) and 272-451 (frame 2), 120/120 identities
+dna_frameshift_midcodon: insertion inside codon 61 -> that codon cannot be aligned; 119/120 identities
+dna_intron44: exon1 91-270, intron 271-314, exon2 315-494
+dna_cds_only (global): 1-360, 120/120 identities; dna_cds_intron44 (global): exons 1-180 and 225-404
+dna_intron45: exon1 91-270, intron 271-315, exon2 316-495

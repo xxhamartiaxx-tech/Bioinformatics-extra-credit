@@ -1,0 +1,19 @@
+3 alignment(s) of repeat_prote (250) vs domain_query (60), matrix BLOSUM62, gaps 11+1*L
+
+=== Alignment 1: score 199, length 60, identity 43 (72%), repeat_prote 41-100, domain_query 1-60 ===
+repeat_prote    41 GQQLSHSTDSDIAANWQGFIICQQGRCMVSENAFDEARGVDPSFLKSIDHHFDEVSVPHM 100
+                   ||||||||...||||.|.||.|||.||||||.|.||||||..||..||.|..||.|||||
+domain_query     1 GQQLSHSTGTTIAANQQDFITCQQYRCMVSEDAHDEARGVMISFGCSIIHNWDENSVPHM 60
+
+
+=== Alignment 2: score 164, length 60, identity 38 (63%), repeat_prote 151-210, domain_query 1-60 ===
+repeat_prote   151 GNQLSHSTGTFIWAWWQDFFERQEYVCMVSPVAFDEARGVMPYFPLSIDHHYDEVSVPMM 210
+                   |.||||||||.|.|..|||...|.|.||||..|.|||||||..|..||.|..||.|||.|
+domain_query     1 GQQLSHSTGTTIAANQQDFITCQQYRCMVSEDAHDEARGVMISFGCSIIHNWDENSVPHM 60
+
+
+=== Alignment 3: score 20, length 24, identity 6 (25%), repeat_prote 33-56, domain_query 29-52 ===
+repeat_prote    33 MSIDCSGSGQQLSHSTDSDIAANW 56
+                   .|.|..........|....|..||
+domain_query    29 VSEDAHDEARGVMISFGCSIIHNW 52
+

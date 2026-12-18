@@ -1,0 +1,18 @@
+PASS  make_units: 8 default units cover all 20 letters once  
+PASS  make_units('none') gives 20 single letters  
+PASS  make_units: unlisted letters become singletons  
+PASS  token_to_regex: class -> [ILMV], two units -> merged sorted class  
+PASS  token_to_regex: single-letter unit has no brackets; all units -> '.'  
+PASS  regex_len counts positions  
+PASS  scramble keeps composition, changes order  
+PASS  prf known answer: tp=2 fp=1 fn=2 -> P=2/3 R=1/2 F1=4/7  0.667 0.500 0.571
+PASS  split_by_fold: 8 train + 2 test, disjoint  
+PASS  learner recovers planted motif C[DE]..[ILMV]P (toy, classes)  regex C[DENQ]...P  P/R/F1 0.97 1.00 0.98
+PASS  regex tokens are unions of whole equivalence classes  C[DENQ]...P
+PASS  regex has no wildcard at either end  C[DENQ]...P
+PASS  regex is short: no longer than the 6-column planted window  length 6
+PASS  no-class learner finds a motif regex with F1>0.95  C[DE]...P
+PASS  random sequences: held-out F1 stays near chance (<0.75), no fake motif  regex . F1 0.67
+PASS  5-fold CV returns 5 rows with mean F1 > 0.95  mean F1 0.993
+
+0 failure(s)

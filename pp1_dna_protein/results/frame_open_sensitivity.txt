@@ -1,0 +1,10 @@
+frame_open=8: genes with extra (spurious) segments: 23 / 40
+exons recovered within +-6 nt on both ends: 109 / 111 (98.2%)
+frame_open=12: genes with extra (spurious) segments: 22 / 40
+exons recovered within +-6 nt on both ends: 109 / 111 (98.2%)
+frame_open=16: genes with extra (spurious) segments: 15 / 40
+exons recovered within +-6 nt on both ends: 95 / 111 (85.6%)
+frame_open=20: genes with extra (spurious) segments: 5 / 40
+exons recovered within +-6 nt on both ends: 73 / 111 (65.8%)
+frame_open=30: genes with extra (spurious) segments: 0 / 40
+exons recovered within +-6 nt on both ends: 58 / 111 (52.3%)

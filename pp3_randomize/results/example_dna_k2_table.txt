@@ -1,0 +1,21 @@
+
+## record real_dna_g2877 (length 1063)
+# 2-mer content (original vs randomized); 16 distinct words in total
+# word  original    samp-with samp-without        euler
+  CG         87           89           88           87
+  GA         85           94           84           85
+  AC         75           75           75           75
+  TC         74           72           74           74
+  CT         72           66           72           72
+  GC         71           71           71           71
+  AG         65           71           64           65
+  AT         64           63           64           64
+  AA         63           68           63           63
+  GG         63           62           63           63
+  CA         60           62           61           60
+  TG         59           64           59           59
+  TA         58           53           58           58
+  CC         57           43           57           57
+  GT         55           60           55           55
+  TT         54           49           54           54
+# sum |original - randomized| over all words: samp-with=68, samp-without=4, euler=0   (0 = exact match)

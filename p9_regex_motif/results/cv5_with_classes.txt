@@ -1,0 +1,7 @@
+559 sequences x 16 columns; units: ILMV DENQ HKR ST AG FWY C P
+fold 1: [AG]....[AG][HKR][ST]        len  8  precision 0.982  recall 1.000  F1 0.991
+fold 2: [AG]....[AG][HKR][ST]        len  8  precision 0.966  recall 1.000  F1 0.982
+fold 3: [AG]....[AG][HKR][ST]        len  8  precision 0.982  recall 1.000  F1 0.991
+fold 4: [AG]....[AG][HKR][ST]        len  8  precision 1.000  recall 1.000  F1 1.000
+fold 5: [AG][HKR][ST]                len  3  precision 0.888  recall 1.000  F1 0.941
+MEAN  precision 0.964  recall 1.000  F1 0.981

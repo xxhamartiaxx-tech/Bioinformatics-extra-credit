@@ -1,0 +1,12 @@
+PASS  protein: top 2 alignments cover domain copies 41-100 and 151-210  41-100, 151-210
+PASS  scores non-increasing  [199, 164, 20]
+PASS  no letter pair shared between alignments
+PASS  reported score == score recomputed from the rows
+PASS  DNA: top 2 alignments cover unit copies 61-140 and 211-290  [(61, 140, 355), (211, 290, 355), (195, 282, 95)]
+PASS  self-alignment: #1 is the full trivial diagonal (250 identities)
+PASS  self-alignment: #2 and #3 are the repeat (offset +-110, mirror images)  [110, -110]
+PASS  25 random cases x 4 alignments: score == independent affine Smith-Waterman on the masked matrix
+INFO  shared pairs over 60 random pairs of 80-mers (5 alignments each): used_score=0 -> 0, forbidden -> 0
+PASS  with used pairs forbidden, alignments never share a pair
+
+0 failure(s)

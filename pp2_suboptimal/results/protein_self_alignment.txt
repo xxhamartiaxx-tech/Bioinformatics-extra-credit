@@ -1,0 +1,41 @@
+4 alignment(s) of repeat_prote (250) vs repeat_prote (250), matrix BLOSUM62, gaps 11+1*L
+
+=== Alignment 1: score 1424, length 250, identity 250 (100%), repeat_prote 1-250, repeat_prote 1-250 ===
+repeat_prote     1 NDMQEDDRTYARSTTPPDIACQCIKWPQRIPPMSIDCSGSGQQLSHSTDSDIAANWQGFI 60
+                   ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+repeat_prote     1 NDMQEDDRTYARSTTPPDIACQCIKWPQRIPPMSIDCSGSGQQLSHSTDSDIAANWQGFI 60
+
+repeat_prote    61 ICQQGRCMVSENAFDEARGVDPSFLKSIDHHFDEVSVPHMNYHRYYKISSPLYPTAGMHL 120
+                   ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+repeat_prote    61 ICQQGRCMVSENAFDEARGVDPSFLKSIDHHFDEVSVPHMNYHRYYKISSPLYPTAGMHL 120
+
+repeat_prote   121 PFDVGDTLYPREGQHMNWHKDAMTKFTHIYGNQLSHSTGTFIWAWWQDFFERQEYVCMVS 180
+                   ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+repeat_prote   121 PFDVGDTLYPREGQHMNWHKDAMTKFTHIYGNQLSHSTGTFIWAWWQDFFERQEYVCMVS 180
+
+repeat_prote   181 PVAFDEARGVMPYFPLSIDHHYDEVSVPMMKPGPRPQRYKGPYKEHHCNNADTWCPYRRI 240
+                   ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+repeat_prote   181 PVAFDEARGVMPYFPLSIDHHYDEVSVPMMKPGPRPQRYKGPYKEHHCNNADTWCPYRRI 240
+
+repeat_prote   241 AVFELHRNAN 250
+                   ||||||||||
+repeat_prote   241 AVFELHRNAN 250
+
+
+=== Alignment 2: score 177, length 60, identity 39 (65%), repeat_prote 41-100, repeat_prote 151-210 ===
+repeat_prote    41 GQQLSHSTDSDIAANWQGFIICQQGRCMVSENAFDEARGVDPSFLKSIDHHFDEVSVPHM 100
+                   |.||||||...|.|.||.|...|...||||..||||||||.|.|..|||||.||||||.|
+repeat_prote   151 GNQLSHSTGTFIWAWWQDFFERQEYVCMVSPVAFDEARGVMPYFPLSIDHHYDEVSVPMM 210
+
+
+=== Alignment 3: score 177, length 60, identity 39 (65%), repeat_prote 151-210, repeat_prote 41-100 ===
+repeat_prote   151 GNQLSHSTGTFIWAWWQDFFERQEYVCMVSPVAFDEARGVMPYFPLSIDHHYDEVSVPMM 210
+                   |.||||||...|.|.||.|...|...||||..||||||||.|.|..|||||.||||||.|
+repeat_prote    41 GQQLSHSTDSDIAANWQGFIICQQGRCMVSENAFDEARGVDPSFLKSIDHHFDEVSVPHM 100
+
+
+=== Alignment 4: score 43, length 34, identity 9 (26%), repeat_prote 90-120, repeat_prote 103-136 ===
+repeat_prote    90 HHFDEVS---VPHMNYHRYYKISSPLYPTAGMHL 120
+                   |.....|   .|....|........|||..|.|.
+repeat_prote   103 HRYYKISSPLYPTAGMHLPFDVGDTLYPREGQHM 136
+

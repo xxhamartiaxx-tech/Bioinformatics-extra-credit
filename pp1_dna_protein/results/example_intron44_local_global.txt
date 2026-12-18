@@ -1,0 +1,168 @@
+==============================================================================
+LOCAL alignment of dna_intron44 (584 nt) with query_protein (120 aa); matrix BLOSUM62
+score 698.0   DNA 91-494   protein 1-120
+matches 120  identities 120 (100.0%)  positives 120  codon gaps 0  residue gaps 0  frame jumps 1
+segments (DNA start-end, frame): 91-267 (f1); 312-494 (f3)
+
+DNA            91 ATG CGT GTA CGA CGG ACT TGG CAT GGC ACC    120
+frame              1   1   1   1   1   1   1   1   1   1
+translation        M   R   V   R   R   T   W   H   G   T
+                   |   |   |   |   |   |   |   |   |   |
+Protein         1  M   R   V   R   R   T   W   H   G   T      10
+
+DNA           121 TCT TAC GGA GAG CGC CTA TTC GAT GTG TGT    150
+frame              1   1   1   1   1   1   1   1   1   1
+translation        S   Y   G   E   R   L   F   D   V   C
+                   |   |   |   |   |   |   |   |   |   |
+Protein        11  S   Y   G   E   R   L   F   D   V   C      20
+
+DNA           151 TAT CCA CGC TAT GGC TAT GCC ACG GAC TGT    180
+frame              1   1   1   1   1   1   1   1   1   1
+translation        Y   P   R   Y   G   Y   A   T   D   C
+                   |   |   |   |   |   |   |   |   |   |
+Protein        21  Y   P   R   Y   G   Y   A   T   D   C      30
+
+DNA           181 TGC CAT ATT TAT GCT AGA ATG CGC TGG CAC    210
+frame              1   1   1   1   1   1   1   1   1   1
+translation        C   H   I   Y   A   R   M   R   W   H
+                   |   |   |   |   |   |   |   |   |   |
+Protein        31  C   H   I   Y   A   R   M   R   W   H      40
+
+DNA           211 ACG ATA CTC TCA GCC GAT CGC AAA CAG GTT    240
+frame              1   1   1   1   1   1   1   1   1   1
+translation        T   I   L   S   A   D   R   K   Q   V
+                   |   |   |   |   |   |   |   |   |   |
+Protein        41  T   I   L   S   A   D   R   K   Q   V      50
+
+DNA           241 GAC AAA ATG ATA ACT TTA GCA GAC TGG [44nt]    311
+frame              1   1   1   1   1   1   1   1   1
+translation        D   K   M   I   T   L   A   D   W  ~~~~~~
+                   |   |   |   |   |   |   |   |   |
+Protein        51  D   K   M   I   T   L   A   D   W  ~~~~~~     59
+
+DNA           312 GAG CCT GAA TTG CCA GAC GCC GCT CAC CAT    341
+frame              3   3   3   3   3   3   3   3   3   3
+translation        E   P   E   L   P   D   A   A   H   H
+                   |   |   |   |   |   |   |   |   |   |
+Protein        60  E   P   E   L   P   D   A   A   H   H      69
+
+DNA           342 TGC TCA CCC CCT CAA GAC TGG CAC AAA ATG    371
+frame              3   3   3   3   3   3   3   3   3   3
+translation        C   S   P   P   Q   D   W   H   K   M
+                   |   |   |   |   |   |   |   |   |   |
+Protein        70  C   S   P   P   Q   D   W   H   K   M      79
+
+DNA           372 GAT CTC ATG GCA CAG GAA TTT ATT GAG GCA    401
+frame              3   3   3   3   3   3   3   3   3   3
+translation        D   L   M   A   Q   E   F   I   E   A
+                   |   |   |   |   |   |   |   |   |   |
+Protein        80  D   L   M   A   Q   E   F   I   E   A      89
+
+DNA           402 TGT AGG AGC GGC GTA CAC CGT ACG CAT TTC    431
+frame              3   3   3   3   3   3   3   3   3   3
+translation        C   R   S   G   V   H   R   T   H   F
+                   |   |   |   |   |   |   |   |   |   |
+Protein        90  C   R   S   G   V   H   R   T   H   F      99
+
+DNA           432 CAA CCG GAA CCG CAG CAT GCT AAA TGG CTG    461
+frame              3   3   3   3   3   3   3   3   3   3
+translation        Q   P   E   P   Q   H   A   K   W   L
+                   |   |   |   |   |   |   |   |   |   |
+Protein       100  Q   P   E   P   Q   H   A   K   W   L     109
+
+DNA           462 GCT CAC GGG CCA TAC TGG GAG TGC TTT CAT    491
+frame              3   3   3   3   3   3   3   3   3   3
+translation        A   H   G   P   Y   W   E   C   F   H
+                   |   |   |   |   |   |   |   |   |   |
+Protein       110  A   H   G   P   Y   W   E   C   F   H     119
+
+DNA           492 CGA    494
+frame              3
+translation        R
+                   |
+Protein       120  R     120
+
+==============================================================================
+GLOBAL alignment of dna_intron44 (584 nt) with query_protein (120 aa); matrix BLOSUM62
+score 664.0   DNA 3-583   protein 1-120
+matches 120  identities 118 (98.3%)  positives 119  codon gaps 0  residue gaps 0  frame jumps 3
+segments (DNA start-end, frame): 3-5 (f3); 94-267 (f1); 312-491 (f3); 581-583 (f2)
+
+DNA             3 ACA [88nt] CGT GTA CGA CGG ACT TGG CAT GGC    117
+frame              3          1   1   1   1   1   1   1   1
+translation        T  ~~~~~~  R   V   R   R   T   W   H   G
+                              |   |   |   |   |   |   |   |
+Protein         1  M  ~~~~~~  R   V   R   R   T   W   H   G       9
+
+DNA           118 ACC TCT TAC GGA GAG CGC CTA TTC GAT GTG    147
+frame              1   1   1   1   1   1   1   1   1   1
+translation        T   S   Y   G   E   R   L   F   D   V
+                   |   |   |   |   |   |   |   |   |   |
+Protein        10  T   S   Y   G   E   R   L   F   D   V      19
+
+DNA           148 TGT TAT CCA CGC TAT GGC TAT GCC ACG GAC    177
+frame              1   1   1   1   1   1   1   1   1   1
+translation        C   Y   P   R   Y   G   Y   A   T   D
+                   |   |   |   |   |   |   |   |   |   |
+Protein        20  C   Y   P   R   Y   G   Y   A   T   D      29
+
+DNA           178 TGT TGC CAT ATT TAT GCT AGA ATG CGC TGG    207
+frame              1   1   1   1   1   1   1   1   1   1
+translation        C   C   H   I   Y   A   R   M   R   W
+                   |   |   |   |   |   |   |   |   |   |
+Protein        30  C   C   H   I   Y   A   R   M   R   W      39
+
+DNA           208 CAC ACG ATA CTC TCA GCC GAT CGC AAA CAG    237
+frame              1   1   1   1   1   1   1   1   1   1
+translation        H   T   I   L   S   A   D   R   K   Q
+                   |   |   |   |   |   |   |   |   |   |
+Protein        40  H   T   I   L   S   A   D   R   K   Q      49
+
+DNA           238 GTT GAC AAA ATG ATA ACT TTA GCA GAC TGG    267
+frame              1   1   1   1   1   1   1   1   1   1
+translation        V   D   K   M   I   T   L   A   D   W
+                   |   |   |   |   |   |   |   |   |   |
+Protein        50  V   D   K   M   I   T   L   A   D   W      59
+
+DNA           268 [44nt] GAG CCT GAA TTG CCA GAC GCC GCT CAC    338
+frame                     3   3   3   3   3   3   3   3   3
+translation       ~~~~~~  E   P   E   L   P   D   A   A   H
+                          |   |   |   |   |   |   |   |   |
+Protein        60 ~~~~~~  E   P   E   L   P   D   A   A   H      68
+
+DNA           339 CAT TGC TCA CCC CCT CAA GAC TGG CAC AAA    368
+frame              3   3   3   3   3   3   3   3   3   3
+translation        H   C   S   P   P   Q   D   W   H   K
+                   |   |   |   |   |   |   |   |   |   |
+Protein        69  H   C   S   P   P   Q   D   W   H   K      78
+
+DNA           369 ATG GAT CTC ATG GCA CAG GAA TTT ATT GAG    398
+frame              3   3   3   3   3   3   3   3   3   3
+translation        M   D   L   M   A   Q   E   F   I   E
+                   |   |   |   |   |   |   |   |   |   |
+Protein        79  M   D   L   M   A   Q   E   F   I   E      88
+
+DNA           399 GCA TGT AGG AGC GGC GTA CAC CGT ACG CAT    428
+frame              3   3   3   3   3   3   3   3   3   3
+translation        A   C   R   S   G   V   H   R   T   H
+                   |   |   |   |   |   |   |   |   |   |
+Protein        89  A   C   R   S   G   V   H   R   T   H      98
+
+DNA           429 TTC CAA CCG GAA CCG CAG CAT GCT AAA TGG    458
+frame              3   3   3   3   3   3   3   3   3   3
+translation        F   Q   P   E   P   Q   H   A   K   W
+                   |   |   |   |   |   |   |   |   |   |
+Protein        99  F   Q   P   E   P   Q   H   A   K   W     108
+
+DNA           459 CTG GCT CAC GGG CCA TAC TGG GAG TGC TTT    488
+frame              3   3   3   3   3   3   3   3   3   3
+translation        L   A   H   G   P   Y   W   E   C   F
+                   |   |   |   |   |   |   |   |   |   |
+Protein       109  L   A   H   G   P   Y   W   E   C   F     118
+
+DNA           489 CAT [89nt] CAG    583
+frame              3          2
+translation        H  ~~~~~~  Q
+                   |          :
+Protein       119  H  ~~~~~~  R     120
+

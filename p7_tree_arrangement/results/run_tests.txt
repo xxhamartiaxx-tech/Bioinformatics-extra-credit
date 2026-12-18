@@ -1,0 +1,12 @@
+PASS  BLOSUM distance of identical sequences is 0
+PASS  distance is symmetric and positive for different sequences  d(AAAA,WWWW)=42
+PASS  rotations of ((a,b),c) give exactly the 4 orders abc, bac, cab, cba
+PASS  optimum of the hand example is 10
+PASS  exact DP equals brute force over all 256 rotations (15 random 9-leaf trees)
+PASS  greedy gives a valid order never better than the optimum; its bits reproduce its order
+PASS  GA (best of 3 short runs) finds the brute-force optimum on all 15 small trees
+PASS  rotating nodes leaves all leaf-to-leaf tree distances unchanged
+PASS  apply_bits order equals leaf_order
+PASS  GA best-so-far never gets worse (elitism)
+
+0 failure(s)

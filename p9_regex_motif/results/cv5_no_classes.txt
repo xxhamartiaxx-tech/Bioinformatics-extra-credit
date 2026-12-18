@@ -1,0 +1,7 @@
+559 sequences x 16 columns; units: A C D E F G H I K L M N P Q R S T V W Y
+fold 1: G....GK[ST]                  len  8  precision 1.000  recall 1.000  F1 1.000
+fold 2: G....GK[ST]                  len  8  precision 1.000  recall 1.000  F1 1.000
+fold 3: G....GK[ST]                  len  8  precision 0.991  recall 1.000  F1 0.996
+fold 4: G....GK[ST]                  len  8  precision 0.991  recall 1.000  F1 0.996
+fold 5: G....GK[ST]                  len  8  precision 1.000  recall 1.000  F1 1.000
+MEAN  precision 0.996  recall 1.000  F1 0.998

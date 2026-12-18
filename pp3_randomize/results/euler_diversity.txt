@@ -1,0 +1,16 @@
+DNA 1063
+ k   % identical to original (mean +- sd)   runs returning the original
+ 1     25.3 +-  1.4                          0/50
+ 2     25.3 +-  1.5                          0/50
+ 3     25.3 +-  1.4                          0/50
+ 4     25.7 +-  1.3                          0/50
+ 5     25.8 +-  1.2                          0/50
+ 6     25.8 +-  1.5                          0/50
+protein 320
+ k   % identical to original (mean +- sd)   runs returning the original
+ 1      5.8 +-  1.2                          0/50
+ 2      6.5 +-  1.5                          0/50
+ 3      8.4 +-  1.6                          0/50
+ 4     47.4 +- 20.1                          0/50
+ 5    100.0 +-  0.0                         50/50
+ 6    100.0 +-  0.0                         50/50

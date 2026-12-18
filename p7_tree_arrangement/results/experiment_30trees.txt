@@ -1,0 +1,26 @@
+
+=== 30 simulated trees, 50 taxa, 100 PAM; sum of BLOSUM62 distances between neighbouring leaves ===
+  original order                   14105.1 +- 1453.6   reduction vs original  0.00%   above optimum  3.34%
+  random rotations (mean of 100)   14099.2 +- 1452.7   reduction vs original  0.04%   above optimum  3.30%
+  greedy                           13785.7 +- 1422.4   reduction vs original  2.26%   above optimum  1.00%
+  genetic algorithm                13677.1 +- 1415.9   reduction vs original  3.04%   above optimum  0.20%
+  exact optimum                    13649.5 +- 1412.7   reduction vs original  3.23%   above optimum  0.00%
+  original vs greedy   paired t-test p = 2.1e-18   Wilcoxon p = 1.9e-09   (smaller in 30 of 30 trees)
+  original vs ga       paired t-test p = 5.3e-22   Wilcoxon p = 1.7e-06   (smaller in 30 of 30 trees)
+  original vs optimal  paired t-test p = 7.3e-23   Wilcoxon p = 1.9e-09   (smaller in 30 of 30 trees)
+  greedy vs GA            paired t-test p = 1.2e-14   (GA better in 30, equal in 0, worse in 0)
+  GA reached the exact optimum in 3 of 30 trees
+  run time per tree: greedy 0.000 s, GA 0.22 s, exact DP 0.01 s
+
+=== 30 simulated trees, 50 taxa, 200 PAM; sum of BLOSUM62 distances between neighbouring leaves ===
+  original order                   22323.9 +- 1521.0   reduction vs original  0.00%   above optimum  3.05%
+  random rotations (mean of 100)   22286.3 +- 1520.6   reduction vs original  0.17%   above optimum  2.87%
+  greedy                           21838.0 +- 1527.6   reduction vs original  2.19%   above optimum  0.79%
+  genetic algorithm                21704.0 +- 1524.0   reduction vs original  2.79%   above optimum  0.17%
+  exact optimum                    21667.5 +- 1520.1   reduction vs original  2.95%   above optimum  0.00%
+  original vs greedy   paired t-test p = 2.0e-17   Wilcoxon p = 1.7e-06   (smaller in 30 of 30 trees)
+  original vs ga       paired t-test p = 1.7e-20   Wilcoxon p = 1.9e-09   (smaller in 30 of 30 trees)
+  original vs optimal  paired t-test p = 2.6e-21   Wilcoxon p = 1.7e-06   (smaller in 30 of 30 trees)
+  greedy vs GA            paired t-test p = 5.8e-13   (GA better in 30, equal in 0, worse in 0)
+  GA reached the exact optimum in 1 of 30 trees
+  run time per tree: greedy 0.000 s, GA 0.22 s, exact DP 0.02 s

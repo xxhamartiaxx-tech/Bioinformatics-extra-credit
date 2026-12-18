@@ -1,0 +1,12 @@
+
+## record real_protein_g2877 (length 320)
+# 2-mer content (original vs randomized); 199 distinct words in total
+# word  original        euler
+  GV          5            5
+  AR          4            4
+  AV          4            4
+  EQ          4            4
+  SR          4            4
+  ST          4            4
+  ... 193 more words (use --counts FILE for the full table)
+# sum |original - randomized| over all words: euler=0   (0 = exact match)

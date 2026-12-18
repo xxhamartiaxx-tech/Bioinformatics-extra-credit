@@ -1,0 +1,23 @@
+3 alignment(s) of dna_repeat (350) vs dna_query (80), matrix NUC.4.4, gaps 5+2*L
+
+=== Alignment 1: score 355, length 80, identity 75 (94%), dna_repeat 61-140, dna_query 1-80 ===
+dna_repeat    61 ACAGTCTGAGCGATCCTCCGTGACTCGGCATACACGGACCCTTCCGCTTCTTGATCTGTGCCCGCTACGCCTCTAAGCTG 140
+                 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||.||||||.|||.|.||||||||||
+dna_query      1 ACAGTCTGAGCGATCCTCCGTGACTCGGCATACACGGACCTTTCCGCTTCTTGATCAGTGCCCTCTAAGTCTCTAAGCTG 80
+
+
+=== Alignment 2: score 355, length 80, identity 75 (94%), dna_repeat 211-290, dna_query 1-80 ===
+dna_repeat   211 ACAGTCTGAGCGATCCTCCGTGACTCGGCATGCACGGACCTTTCCGCTTGTTGCTCAGCGCCCTCTAAGTCTCTAAGATG 290
+                 |||||||||||||||||||||||||||||||.|||||||||||||||||.|||.||||.||||||||||||||||||.||
+dna_query      1 ACAGTCTGAGCGATCCTCCGTGACTCGGCATACACGGACCTTTCCGCTTCTTGATCAGTGCCCTCTAAGTCTCTAAGCTG 80
+
+
+=== Alignment 3: score 95, length 99, identity 57 (58%), dna_repeat 195-282, dna_query 4-79 ===
+dna_repeat   195 GTTTGCGCGA-CCT--GGGACAGTCTGAGCGATCCTCCGTGACTCGGCATGCACGGACCTTTCCGCTTG-T---TG--CT 265
+                 ||.||.|||| |||  |.|||  || | || ||.| .|| |||    |.|.| ||   |||    |||| |   ||  ||
+dna_query      4 GTCTGAGCGATCCTCCGTGAC--TC-G-GC-ATAC-ACG-GAC----CTTTC-CG---CTT----CTTGATCAGTGCCCT 64
+
+dna_repeat   266 C--AGCGCCCTCTAAGTCT 282
+                 |  ||   .||||||| ||
+dna_query     65 CTAAG---TCTCTAAG-CT 79
+

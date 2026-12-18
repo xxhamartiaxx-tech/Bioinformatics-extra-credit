@@ -1,0 +1,15 @@
+PASS  euler exact k-mer counts, DNA, k=1..7 (20 runs each)
+PASS  euler keeps first and last (k-1) letters, DNA
+PASS  euler exact k-mer counts, protein, k=1..4 (20 runs each)
+PASS  euler keeps first and last (k-1) letters, protein
+PASS  euler exact k-mer counts, alphanumeric, k=1..3 (20 runs each)
+PASS  euler keeps first and last (k-1) letters, alphanumeric
+PASS  euler k=3 on a 1 kb sequence returns the original only 0/50 times
+PASS  different seeds give different outputs
+PASS  euler is uniform over all 16 valid sequences of a toy case (chi2=7.3, 99.9% limit 37.8, df=15)
+PASS  sampling (replacement=True) keeps length and alphabet
+PASS  sampling (replacement=False) keeps length and alphabet
+PASS  sampling without replacement at k=1 is a pure shuffle (exact composition)
+PASS  sampling with replacement at k=4 is NOT exact (as expected)
+
+0 failure(s)
