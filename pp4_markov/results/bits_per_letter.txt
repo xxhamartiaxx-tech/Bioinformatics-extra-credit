@@ -1,0 +1,15 @@
+
+dna: train 600000 letters, held-out A 200000 letters
+order     parameters   train bits held-out bits    contexts seen
+0                  4       1.9990       1.9986                1
+1                 16       1.9960       1.9957                4
+2                 64       1.9929       1.9930               16
+3                256       1.9888       1.9900               64
+4               1024       1.9868       1.9892              256
+
+protein: train 230872 letters, held-out A 70621 letters
+order     parameters   train bits held-out bits    contexts seen
+0                 20       4.1750       4.1702                1
+1                400       4.1667       4.1640               20
+2               8000       4.1367       4.1794              400
+3             160000       3.7972       4.3785             7946

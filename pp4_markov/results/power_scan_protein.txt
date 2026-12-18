@@ -1,0 +1,25 @@
+kind=protein: fraction of 200 replicates rejected at alpha=0.05; n = sequences per sample
+
+word length w=1
+compared with real A  n=10    n=20    n=40    n=80    n=150 
+real B (control)     0.89    0.85    0.84    0.78    0.00 
+order 0              0.61    0.59    0.53    0.36    0.03 
+order 1              0.66    0.68    0.59    0.62    0.47 
+order 2              0.69    0.69    0.65    0.62    0.46 
+order 3              0.98    1.00    1.00    1.00    1.00 
+
+word length w=2
+compared with real A  n=10    n=20    n=40    n=80    n=150 
+real B (control)     0.48    0.48    0.47    0.33    0.00 
+order 0              0.34    0.48    0.81    0.97    1.00 
+order 1              0.28    0.24    0.25    0.33    0.42 
+order 2              0.26    0.23    0.28    0.35    0.43 
+order 3              0.57    0.93    1.00    1.00    1.00 
+
+word length w=3
+compared with real A  n=10    n=20    n=40    n=80    n=150 
+real B (control)     0.01    0.10    0.18    0.15    0.00 
+order 0              0.01    0.10    0.20    0.62    0.99 
+order 1              0.00    0.05    0.13    0.23    0.52 
+order 2              0.00    0.04    0.07    0.20    0.53 
+order 3              0.01    0.09    0.12    0.47    1.00 

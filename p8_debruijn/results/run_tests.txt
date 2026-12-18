@@ -1,0 +1,16 @@
+PASS  random_genome length and A frequency ~0.4  A=0.401
+PASS  3 copies of a 200-bp repeat are present (50-mers inside it occur 3 times)  repeated 50-mers=151
+PASS  read count = coverage*G/read_len
+PASS  error-free reads are exact substrings
+PASS  observed error rate ~ 0.02  0.0203
+PASS  full coverage, no repeats: one contig == genome  contigs=1
+PASS  A-R-B-R-C gives 4 contigs and 4 connections  contigs=4 links=4 lens=[104, 321, 323, 344]
+PASS  repeat contig length = |R| + shared flank bases  expected 104, contig lengths [104, 321, 323, 344]
+PASS  LW formula N*exp(-c*(1-theta))
+PASS  refined LW: one read gives exactly 1 contig; huge genome approaches N*exp(-c(1-theta))
+PASS  island_count: read 10, k 4 => linked if start gap <= 7; starts 0,5,12,40 -> 2 islands (0,5,12 | 40)
+PASS  island_count: starts 0,5,13 -> gap 8 > 7 -> 2 islands
+PASS  error-free assembly: contigs == islands (T = k-1) in all 40 random trials  40/40
+PASS  one sequencing error adds contigs; min_count=2 restores 1 contig  raw=4 filtered=1
+
+0 failure(s)

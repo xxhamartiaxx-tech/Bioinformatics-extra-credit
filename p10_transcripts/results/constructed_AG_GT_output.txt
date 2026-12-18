@@ -1,0 +1,6 @@
+== constructed_gene_AG_GT (173 nt)
+longest ORF: 36 codons (36 aa), starts at nt 13
+exons (1-based):   13-75, 117-161
+introns removed:   76-116 (41 nt)
+protein:
+  MAAAAAAAAAAAAAAAAAAAAKKKKKKKKKKKKKKK

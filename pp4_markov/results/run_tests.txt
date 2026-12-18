@@ -1,0 +1,11 @@
+PASS  order 0 probabilities = letter frequencies (A .75, C .25)
+PASS  order 1 trained on ABAB... generates alternating letters  ABABABABABABABABABAB
+PASS  unseen context CC backs off without error
+PASS  order 0 model reproduces a 2:1:1:1 composition (A about 0.40)  A=0.400
+PASS  chi-square: identical tables give p = 1
+PASS  chi-square: 50/50 vs 90/10 is rejected (p < 1e-10)  p=7.7e-85
+PASS  calibration: same-model samples rejected 5.0% (expect 5%, allowed 2-9%)
+PASS  redundancy filter rejects an 80%-identical copy
+PASS  redundancy filter accepts an unrelated protein
+
+0 failure(s)

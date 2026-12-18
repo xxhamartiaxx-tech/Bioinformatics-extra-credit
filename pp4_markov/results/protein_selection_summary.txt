@@ -1,0 +1,10 @@
+kind=protein threshold=0.30  candidates examined=890  kept=800  rejected as redundant=90
+kept: max identity to any earlier kept sequence: median 0.217  95th pct 0.267  max 0.290
+rejected: identity median 0.400, max 0.983
+train   500 sequences,   230872 letters
+testA   150 sequences,    70621 letters
+testB   150 sequences,    69862 letters
+
+real	0m6.961s
+user	0m6.859s
+sys	0m0.036s

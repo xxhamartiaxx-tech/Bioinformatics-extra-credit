@@ -1,0 +1,17 @@
+kind=protein  replicates=200  sequences per sample=40 (about 19518 letters)  alpha=0.05
+training set: 500 sequences, 230872 letters; held-out A: 150, B: 150 sequences
+Fraction of replicates in which chi-square REJECTS 'same distribution' (expected 0.05 if the same; binomial s.e. 0.015)
+compared with real A   w=1     w=2     w=3  
+real B (control)     0.83    0.40    0.17 
+order 0              0.52    0.75    0.20 
+order 1              0.65    0.26    0.12 
+order 2              0.61    0.28    0.10 
+order 3              1.00    0.99    0.18 
+
+Median chi-square / degrees of freedom (about 1.0 when the distributions agree):
+compared with real A   w=1     w=2     w=3  
+real B (control)     2.47    1.10    1.13 
+order 0              1.61    1.19    1.21 
+order 1              1.78    1.07    1.09 
+order 2              1.75    1.08    1.05 
+order 3             10.85    1.50    1.08 

@@ -1,0 +1,10 @@
+kind=dna threshold=0.50  candidates examined=563  kept=500  rejected as redundant=63
+kept: max identity to any earlier kept sequence: median 0.450  95th pct 0.480  max 0.490
+rejected: identity median 0.510, max 0.960
+train   300 sequences,   600000 letters
+testA   100 sequences,   200000 letters
+testB   100 sequences,   200000 letters
+
+real	0m14.422s
+user	0m14.153s
+sys	0m0.111s

@@ -1,0 +1,85 @@
+3428 candidate genes (2-4 exons, introns 30-250 nt, <= 1500 nt); testing 40
+
+A: AG...GT (assignment)
+  genes with an ORF:           40/40
+  exact annotated protein:     0/40
+  >=95% of annotated protein:  2/40
+  mean fraction covered:       0.597
+  ORF longer than annotated:   31/40  (median extra residues 122)
+  fraction of the ORF that is correct (residues in shared blocks >= 5 aa): mean 0.804, median 0.841
+  fraction of the annotated protein recovered (same blocks):               mean 0.850
+  extra regions at the N-terminal end: 6 genes, mean length 16 aa
+  extra regions at the C-terminal end: 10 genes, mean length 34 aa
+  extra internal regions (retained/misplaced intron or other-frame sequence): 54 regions in 33 genes, mean length 30 aa
+  real introns recovered:      0 of 75
+  ORF uses 0 introns:          2/40 (annotated genes all have >=1)
+
+B: GT...AG (biological)
+  genes with an ORF:           40/40
+  exact annotated protein:     4/40
+  >=95% of annotated protein:  7/40
+  mean fraction covered:       0.680
+  ORF longer than annotated:   36/40  (median extra residues 108)
+  fraction of the ORF that is correct (residues in shared blocks >= 5 aa): mean 0.866, median 0.914
+  fraction of the annotated protein recovered (same blocks):               mean 0.936
+  extra regions at the N-terminal end: 4 genes, mean length 9 aa
+  extra regions at the C-terminal end: 10 genes, mean length 30 aa
+  extra internal regions (retained/misplaced intron or other-frame sequence): 49 regions in 32 genes, mean length 25 aa
+  real introns recovered:      13 of 75
+  ORF uses 0 introns:          2/40 (annotated genes all have >=1)
+
+C: no splicing (plain longest ORF)
+  genes with an ORF:           40/40
+  exact annotated protein:     0/40
+  >=95% of annotated protein:  1/40
+  mean fraction covered:       0.490
+  ORF longer than annotated:   3/40  (median extra residues 12)
+  fraction of the ORF that is correct (residues in shared blocks >= 5 aa): mean 0.830, median 0.921
+  fraction of the annotated protein recovered (same blocks):               mean 0.517
+  extra regions at the N-terminal end: 7 genes, mean length 28 aa
+  extra regions at the C-terminal end: 19 genes, mean length 27 aa
+  extra internal regions (retained/misplaced intron or other-frame sequence): 5 regions in 5 genes, mean length 27 aa
+  real introns recovered:      0 of 75
+  ORF uses 0 introns:          40/40 (annotated genes all have >=1)
+
+per gene (A | B): ORF aa / annotated aa, covered, introns used vs true
+g10.t1         A:  430/436  cov 0.91 int 2/1             B:  444/436  cov 0.93 int 1/1 
+g10259.t1      A:  135/101  cov 0.45 int 1/2             B:  150/101  cov 0.44 int 2/2 
+g10517.t1      A:  106/92   cov 0.52 int 1/1             B:  107/92   cov 0.99 int 1/1 
+g10780.t1      A:  403/369  cov 0.68 int 3/3             B:  411/369  cov 0.69 int 3/3 
+g11089.t1      A:  269/268  cov 0.57 int 3/3             B:  289/268  cov 0.61 int 2/3 
+g1226.t1       A:  344/315  cov 0.49 int 3/3             B:  357/315  cov 0.50 int 3/3 
+g1459.t1       A:  348/318  cov 0.53 int 1/2             B:  341/318  cov 0.58 int 1/2 
+g1678.t1       A:  153/142  cov 0.54 int 1/1             B:  150/142  cov 0.54 int 1/1 
+g1926.t1       A:  401/349  cov 0.54 int 2/3             B:  412/349  cov 0.54 int 2/3 
+g2198.t1       A:  426/429  cov 0.68 int 3/2             B:  429/429  cov 1.00 int 2/2 EXACT
+g2414.t1       A:  247/237  cov 0.54 int 1/1             B:  248/237  cov 0.54 int 1/1 
+g2645.t1       A:  319/330  cov 0.88 int 1/1             B:  330/330  cov 1.00 int 1/1 EXACT
+g2902.t1       A:  193/189  cov 0.49 int 2/2             B:  203/189  cov 0.49 int 2/2 
+g3164.t1       A:  354/307  cov 0.65 int 4/3             B:  359/307  cov 0.65 int 5/3 
+g3449.t1       A:  281/290  cov 0.52 int 3/1             B:  296/290  cov 0.58 int 1/1 
+g369.t1        A:  242/224  cov 0.75 int 1/1             B:  246/224  cov 0.75 int 1/1 
+g3966.t1       A:  234/212  cov 0.60 int 1/1             B:  238/212  cov 0.60 int 1/1 
+g4188.t1       A:  204/205  cov 0.62 int 1/1             B:  205/205  cov 1.00 int 1/1 EXACT
+g4435.t1       A:  406/406  cov 0.95 int 2/1             B:  407/406  cov 1.00 int 1/1 
+g4718.t1       A:  197/182  cov 0.14 int 2/2             B:  199/182  cov 0.65 int 2/2 
+g4986.t1       A:  306/302  cov 0.46 int 3/2             B:  313/302  cov 0.50 int 2/2 
+g5238.t1       A:  395/359  cov 0.70 int 2/3             B:  386/359  cov 0.95 int 3/3 
+g5505.t1       A:  347/323  cov 0.72 int 2/1             B:  348/323  cov 0.44 int 2/1 
+g5758.t1       A:  420/409  cov 0.64 int 4/3             B:  419/409  cov 0.91 int 3/3 
+g6024.t1       A:  258/234  cov 0.56 int 0/1             B:  258/234  cov 0.56 int 0/1 
+g6236.t1       A:  388/380  cov 0.96 int 1/1             B:  392/380  cov 0.96 int 1/1 
+g6505.t1       A:  163/150  cov 0.56 int 1/1             B:  162/150  cov 0.56 int 1/1 
+g679.t1        A:  238/217  cov 0.24 int 4/3             B:  234/217  cov 0.31 int 3/3 
+g7033.t1       A:  213/184  cov 0.54 int 3/2             B:  208/184  cov 0.59 int 4/2 
+g733.t1        A:  365/387  cov 0.62 int 2/2             B:  406/387  cov 0.62 int 2/2 
+g7590.t1       A:  317/266  cov 0.56 int 3/2             B:  309/266  cov 0.65 int 2/2 
+g7847.t1       A:  208/189  cov 0.60 int 2/3             B:  217/189  cov 0.60 int 2/3 
+g81.t1         A:  301/284  cov 0.55 int 2/2             B:  306/284  cov 0.81 int 1/2 
+g8306.t1       A:  390/361  cov 0.49 int 5/3             B:  406/361  cov 0.52 int 4/3 
+g8528.t1       A:  376/307  cov 0.42 int 3/3             B:  371/307  cov 0.45 int 4/3 
+g8770.t1       A:  151/156  cov 0.40 int 3/2             B:  161/156  cov 0.73 int 2/2 
+g8968.t1       A:  369/338  cov 0.40 int 3/3             B:  380/338  cov 0.37 int 3/3 
+g9208.t1       A:  397/390  cov 0.64 int 1/1             B:  398/390  cov 0.66 int 2/1 
+g9450.t1       A:  472/435  cov 0.93 int 0/1             B:  472/435  cov 0.93 int 0/1 
+g9693.t1       A:  205/236  cov 0.84 int 1/1             B:  236/236  cov 1.00 int 1/1 EXACT

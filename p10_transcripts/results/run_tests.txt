@@ -1,0 +1,9 @@
+PASS  300 random short sequences: DP ORF length equals brute-force enumeration of all splicings
+PASS  constructed gene, assignment motifs AG..GT: spliced ORF is the 36-residue protein  36 aa
+PASS  same with biological motifs GT..AG
+PASS  codon spanning a splice junction is read correctly (M A9 K8)  MAAAAAAAAAKKKKKKKK
+PASS  sequence without ATG gives None
+PASS  ORF without stop is rejected by default
+PASS  --allow-open accepts it
+
+0 failure(s)

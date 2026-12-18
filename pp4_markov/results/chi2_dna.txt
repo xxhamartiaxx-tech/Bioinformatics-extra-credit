@@ -1,0 +1,19 @@
+kind=dna  replicates=200  sequences per sample=30 (about 60000 letters)  alpha=0.05
+training set: 300 sequences, 600000 letters; held-out A: 100, B: 100 sequences
+Fraction of replicates in which chi-square REJECTS 'same distribution' (expected 0.05 if the same; binomial s.e. 0.015)
+compared with real A   w=1     w=2     w=3     w=4  
+real B (control)     0.89    0.83    0.98    0.41 
+order 0              0.39    1.00    1.00    1.00 
+order 1              0.37    0.32    0.99    0.98 
+order 2              0.46    0.32    0.63    0.52 
+order 3              0.45    0.36    0.69    0.14 
+order 4              0.43    0.35    0.67    0.11 
+
+Median chi-square / degrees of freedom (about 1.0 when the distributions agree):
+compared with real A   w=1     w=2     w=3     w=4  
+real B (control)     7.33    2.65    2.09    1.12 
+order 0              2.07    5.13    3.06    1.73 
+order 1              2.13    1.41    1.93    1.36 
+order 2              2.27    1.40    1.40    1.16 
+order 3              2.36    1.47    1.43    1.04 
+order 4              2.29    1.45    1.43    1.04 

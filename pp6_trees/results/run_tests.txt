@@ -1,0 +1,17 @@
+PASS  Fitch: ((a,b),(c,d)) with AATT needs 1 mutation
+PASS  Fitch: ((a,c),(b,d)) with AATT needs 2 mutations
+PASS  a singleton column is uninformative: same length (1) on all three topologies
+PASS  informative_sites counts AATT but not AAAT
+PASS  4 different residues on a 4-leaf tree: 3 mutations
+PASS  pass 2 reconstruction has exactly as many changes as the Fitch length (421)
+PASS  pass 2 leaf states equal the observed sequences
+PASS  Fitch length <= true number of mutations  421 <= 664
+PASS  lecture example (equal-weight average): Human-Chimp 88, Human-Gorilla 104.5, Human-Orang 165.5
+PASS  size-weighted UPGMA gives 165.33 for Human-Orang
+PASS  UPGMA recovers an ultrametric tree exactly (RF = 0, RMS = 0)
+PASS  Kimura protein correction at p = 0.5 equals -ln(1-0.5-0.05) = 0.7985
+PASS  Kimura correction is close to p for small p (p = 0.02)
+PASS  least squares recovers an additive tree: Q = 0 and distances reproduced  Q=1.2e-28
+PASS  Robinson-Foulds of two different 4-leaf topologies is 1
+
+0 failure(s)
